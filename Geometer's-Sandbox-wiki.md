@@ -1,5 +1,3 @@
-Welcome to the Geometer's Sandbox wiki!
-
 **Subprojects:**
 
 * Scene creator
