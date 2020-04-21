@@ -87,7 +87,7 @@ iterative_placement(scene, \
                     print_progress=False)
 ```
 
-It returns an object of type `Placement` (or `None`, if the placement is not found). The object contains some useful methods:
+It returns an object of type `Placement` (or `None`, if placement is not found). The object contains some useful methods:
 
 ```python
 location(point)                    # pair (x, y)
