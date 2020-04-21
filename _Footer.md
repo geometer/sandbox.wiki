@@ -1,1 +1,1 @@
-Geometer's Sandbox project, 2020
+© Geometer's Sandbox project, 2020
