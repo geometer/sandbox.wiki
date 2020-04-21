@@ -83,7 +83,7 @@ triangle = Scene.Triangle((A, B, C))
 scene.equilateral_constraint(triangle, comment=LazyComment('Given: %s is equilateral', triangle))
 ```
 
-The constraint satisfies automatically, but it is used in proofs and makes them more readable.
+The constraint satisfies automatically, but it is used in proofs and makes reasons more readable.
 
 ## API details
 
