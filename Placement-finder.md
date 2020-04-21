@@ -8,19 +8,23 @@ There are two types of scenes:
 
 An equilateral triangle can be described in two ways. The first one uses constructions only:
 
-`A = scene.free_point(label='A')
+```python
+A = scene.free_point(label='A')
 B = scene.free_point(label='B')
 circle0 = A.circle_through(B)
 circle1 = B.circle_through(A)
-C = circle0.intersection_point(circle1, label='C')`
+C = circle0.intersection_point(circle1, label='C')
+```
 
 Another one uses constraints:
 
-`A = scene.free_point(label='A')
+```python
+A = scene.free_point(label='A')
 B = scene.free_point(label='B')
 C = scene.free_point(label='C')
 AB = A.segment(B)
 AC = A.segment(C)
 BC = B.segment(C)
 AB.congruent_constraint(AC)
-AB.congruent_constraint(BC)`
+AB.congruent_constraint(BC)
+```
