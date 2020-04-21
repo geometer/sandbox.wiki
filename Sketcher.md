@@ -9,7 +9,7 @@ from sandbox.sketcher import sketch
 sketch(scene)
 ```
 
-The sketcher is quite weak at the moment, it does not render circles, and automatically decides which segments of straight lines to render. It does not support any colours, styles, etc. Maybe the project improves in the future (see [[possible features|#possible-sketcher-features]] below). Currently, it is considered as a sample, not as a user-friendly app.
+The sketcher is quite weak at the moment, it does not render circles, and automatically decides which segments of straight lines to render. It does not support any colours, styles, etc. Maybe the project improves in the future (see [possible features](#possible-sketcher-features) below). Currently, it is considered as a sample, not as a user-friendly app.
 
 There are few samples of sketching, see scripts `sketch_*.py` in [python](https://github.com/geometer/sandbox/tree/master/python) folder.
 
