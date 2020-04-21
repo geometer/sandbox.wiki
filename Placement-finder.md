@@ -68,7 +68,7 @@ Moreover, for complicated scenes, the iteration process might fall. The finder s
 
 ### Which scene type is better?
 
-This depends on whatever you do. If the main goal is to sketch the scene, the placement is an important part, and for the simpler scene, the finder works quicker. There is no visible difference for the equilateral triangle sample as it is quite small. For scenes with more elements, the difference might be significant.
+The answer depends on whatever you do. If the main goal is to sketch the scene, the placement is an important part, and for the simpler scene, the finder works quicker. There is no visible difference for the equilateral triangle sample as it is quite small. For scenes with more elements, the difference might be significant.
 
 On the other hand, if you do not run the placement, but want to get a clear proof of some theorem, the compound scene works a little bit better. At least it does not explain that “the triangle is equilateral because the circles have the same radius, etc.”.
 
