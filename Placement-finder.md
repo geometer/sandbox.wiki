@@ -8,7 +8,7 @@ To use the finder, write
 ```python
 from sandbox import iterative_placement
 
-<your scene creation code here>
+# your scene creation code here
 
 placement = iterative_placement(scene)
 
