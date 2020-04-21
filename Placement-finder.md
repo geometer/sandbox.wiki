@@ -56,7 +56,7 @@ In this case, the finder generates three arbitrary points on the plane and then 
 
 Moreover, for complicated scenes, the iteration process might fall. The finder starts again and again until the placement is found, or until it reaches the max number of attempts.
 
-## Which scene variant is better?
+### Which scene type is better?
 
 This depends on whatever you do. If the main goal is to sketch the scene, the placement is an important part, and for the simpler scene, the finder works quicker. There is no visible difference for the equilateral triangle sample as it is quite small. For scenes with more elements, the difference might be significant.
 
