@@ -1,2 +1,2 @@
 - [[Geometer's Sandbox|Home]]
-  * [[Placement finder|Placement-finder]]
+  * [[Placement Finder|Placement-finder]]
