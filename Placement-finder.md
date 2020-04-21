@@ -15,7 +15,7 @@ loc = placement.location(pointA)
 print('A (%s %s)' % (loc.x, loc.y))
 ```
 
-The process is not necessary iterative, as described below.
+The process is not necessary iterative, as described below. Despite the method name.
 
 ## How the finder works
 
