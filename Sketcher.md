@@ -8,3 +8,5 @@ from sandbox.sketcher import sketch
 
 sketch(scene)
 ```
+
+There are few samples of sketching, see scripts `sketch_*.py` in the [python](python) folder.
