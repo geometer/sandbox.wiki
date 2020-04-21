@@ -7,6 +7,10 @@ To use the finder, write
 from sandbox import iterative_placement
 
 placement = iterative_placement(scene)
+
+pointA = scene.get('A')
+loc = placement.location(pointA)
+print('A (%s %s)' % (loc.x, loc.y))
 ```
 
 The process is not necessary iterative, as described below.
@@ -50,7 +54,7 @@ In this case, the finder generates three arbitrary points on the plane and then 
 
 Moreover, for complicated scenes, the iteration process might fall. The finder starts again and again until the placement is found, or until it reaches the max number of attempts.
 
-## Parameters
+## API details
 
 The main method declared as
 ```python
@@ -59,3 +63,16 @@ iterative_placement(scene, \
                     max_iterations=400, \
                     print_progress=False)
 ```
+
+It returns an object of type `Placement` (or `None`, if the placement is not found). The object contains some useful methods:
+
+```python
+location(point)                    # pair (x, y)
+length(vector)                     # length of the given vector
+length2(vector)                    # square of the length
+scalar_product(vector0, vector1)   # scalar product of the vectors
+vector_product(vector0, vector1)   # signed length of the vector product
+angle(angle)                       # value of the angle in radians, from 0 to π
+```
+
+
