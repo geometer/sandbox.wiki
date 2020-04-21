@@ -1,3 +1,11 @@
+- [What the placement finder is](#what-the-placement-finder-is)
+- [Quickstart](#quickstart)
+- [How the finder works](#how-the-finder-works)
+  * [Scene types](#scene-types)
+  * [Example: equialteral triangle](#example--equialteral-triangle)
+  * [Which scene type is better?](#which-scene-type-is-better-)
+- [API details](#api-details)
+
 ## What the placement finder is
 
 Placement finder takes a scene description and generates a placement on the plane, i.e. a map `point -> (x, y)` that satisfies all the scene constraints.
