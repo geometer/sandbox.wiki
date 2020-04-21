@@ -37,7 +37,7 @@ circle1 = B.circle_through(A)
 C = circle0.intersection_point(circle1, label='C')
 ```
 
-For this scene, the finder generates arbitrary coordinates for `A` and `B`, then arbitrary selects one of the intersection points. That's all. The operations are always the same.
+For this scene, the finder generates arbitrary coordinates for `A` and `B`, then arbitrarily selects one of the intersection points. That's all. The operations are always the same.
 
 Another one uses constraints as well:
 
