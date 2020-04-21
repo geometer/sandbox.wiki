@@ -72,7 +72,7 @@ This depends on whatever you do. If the main goal is to sketch the scene, the pl
 
 On the other hand, if you do not run the placement, but want to get a clear proof of some theorem, the compound scene works a little bit better. At least it does not explain that “the triangle is equilateral because the circles have the same radius, etc.”.
 
-Seems like there is a combined way that works well for both goals. Here it is:
+Fortunately, there is a combined way that works well for both goals. Here it is:
 ```python
 A = scene.free_point(label='A')
 B = scene.free_point(label='B')
