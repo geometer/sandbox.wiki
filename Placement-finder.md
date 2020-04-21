@@ -56,6 +56,25 @@ In this case, the finder generates three arbitrary points on the plane and then 
 
 Moreover, for complicated scenes, the iteration process might fall. The finder starts again and again until the placement is found, or until it reaches the max number of attempts.
 
+## Which scene variant is better?
+
+This depends on whatever you do. If the main goal is to sketch the scene, the placement is an important part, and for the simpler scene, the finder works quicker. There is no visible difference for the equilateral triangle sample as it is quite small. For scenes with more elements, the difference might be significant.
+
+On the other hand, if you do not run the placement, but want to get a clear proof of some theorem, the compound scene works a little bit better. At least it does not explain that “the triangle is equilateral because the circles have the same radius, etc.”.
+
+Seems like there is a combined way that works well for both goals. Here it is:
+```python
+A = scene.free_point(label='A')
+B = scene.free_point(label='B')
+circle0 = A.circle_through(B, layer='invisible')
+circle1 = B.circle_through(A, layer='invisible')
+C = circle0.intersection_point(circle1, label='C')
+triangle = Scene.Triangle((A, B, C))
+scene.equilateral_constraint(triangle, comment=LazyComment('Given: %s is equilateral', triangle))
+```
+
+The constraint satisfies automatically, but it is used in proofs and makes them more readable.
+
 ## API details
 
 The main method declared as
