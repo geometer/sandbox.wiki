@@ -54,5 +54,8 @@ Moreover, for complicated scenes, the iteration process might fall. The finder s
 
 The main method declared as
 ```python
-iterative_placement(scene, max_attempts=10000, max_iterations=400, print_progress=False)
+iterative_placement(scene, \
+                    max_attempts=10000, \
+                    max_iterations=400, \
+                    print_progress=False)
 ```
