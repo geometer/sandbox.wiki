@@ -9,4 +9,4 @@ from sandbox.sketcher import sketch
 sketch(scene)
 ```
 
-There are few samples of sketching, see scripts `sketch_*.py` in the [python](python) folder.
+There are few samples of sketching, see scripts `sketch_*.py` in the [python](https://github.com/geometer/sandbox/tree/master/python) folder.
