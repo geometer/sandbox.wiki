@@ -1,4 +1,4 @@
-Placement finder is an app that takes a scene description and generates a placement on the plane, i.e. a map `point -> (x, y)` that satisfies all the scene constraints.
+Placement finder takes a scene description and generates a placement on the plane, i.e. a map `point -> (x, y)` that satisfies all the scene constraints.
 
 ## Quickstart
 
