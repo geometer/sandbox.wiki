@@ -6,8 +6,8 @@ The goal of the project is to create an app that takes a human-readable descript
 
 **Subprojects:**
 
-* Scene creator
-* [[Placement finder|Placement-finder]]
-* Property hunter
+* Scene Creator
+* [[Placement Finder|Placement-finder]]
+* Property Hunter
 * Explainer
-* Sketcher
+* [[Sketcher|Sketcher]]
